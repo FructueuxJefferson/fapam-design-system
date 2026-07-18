@@ -1,0 +1,20 @@
+<svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FAPAM chick — rounded">
+  
+  
+  <g stroke="#97650B" stroke-width="5.5" stroke-linecap="round">
+    <line x1="55" y1="100" x2="55" y2="118"></line>
+    <line x1="55" y1="118" x2="64" y2="118"></line>
+    <line x1="71" y1="100" x2="71" y2="118"></line>
+    <line x1="71" y1="118" x2="80" y2="118"></line>
+  </g>
+  
+  <path d="M63 16&#xA;           C82 16 96 30 96 49&#xA;           C96 55 94 60 91 65&#xA;           C99 70 104 80 104 90&#xA;           C104 104 90 114 62 114&#xA;           C36 114 22 103 22 84&#xA;           C22 62 34 46 48 38&#xA;           C46 34 45 29 45 25&#xA;           C45 19 53 16 63 16 Z" fill="#E6A417"></path>
+  
+  <path d="M60 8 C64 12 65 17 63 21 C61 17 58 15 55 15 C57 11 58 9 60 8 Z" fill="#E6A417"></path>
+  
+  <path d="M46 58 C58 60 70 70 74 86 C60 88 46 80 40 66 C41 62 43 59 46 58 Z" fill="#C98A12"></path>
+  
+  <path d="M95 46 L114 51 L95 58 Z" fill="#B87D10"></path>
+  
+  <circle cx="80" cy="46" r="4.4" fill="#14170F"></circle>
+</svg>

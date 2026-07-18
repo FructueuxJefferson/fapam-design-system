@@ -1,0 +1,8 @@
+/* FAPAM webfonts — Google Fonts hosted.
+   Display : Archivo        — industrial grotesque, authoritative, expandable widths.
+   Body    : IBM Plex Sans  — technical, credible, excellent FR/EN coverage.
+   Mono    : IBM Plex Mono  — data, references, tokens, batch numbers.
+   NOTE: these are Google-hosted substitutions chosen for the brief; if you want
+   self-hosted binaries, drop the .woff2 files in assets/fonts and replace this file. */
+
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap");

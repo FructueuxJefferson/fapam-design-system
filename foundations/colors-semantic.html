@@ -1,0 +1,21 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Semantic — Status" subtitle="Success · warning · danger · info with soft grounds" -->
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+  body{margin:0;font-family:var(--font-body);background:var(--paper);padding:18px}
+  .row{display:flex;gap:12px}
+  .cell{flex:1;border-radius:8px;padding:12px;background:var(--white);border:1px solid var(--border-subtle)}
+  .chip{display:flex;align-items:center;gap:8px}
+  .dot{width:14px;height:14px;border-radius:50%}
+  .nm{font-family:var(--font-display);font-weight:700;font-size:13px;color:var(--text-strong)}
+  .hx{font-family:var(--font-mono);font-size:10px;color:var(--text-muted);margin-top:4px}
+  .soft{height:16px;border-radius:5px;margin-top:8px}
+</style></head>
+<body>
+  <div class="row">
+    <div class="cell"><div class="chip"><span class="dot" style="background:var(--status-success)"></span><span class="nm">Success</span></div><div class="hx">#237A4F</div><div class="soft" style="background:var(--status-success-soft)"></div></div>
+    <div class="cell"><div class="chip"><span class="dot" style="background:var(--status-warning)"></span><span class="nm">Warning</span></div><div class="hx">#D19116</div><div class="soft" style="background:var(--status-warning-soft)"></div></div>
+    <div class="cell"><div class="chip"><span class="dot" style="background:var(--status-danger)"></span><span class="nm">Danger</span></div><div class="hx">#B8362B</div><div class="soft" style="background:var(--status-danger-soft)"></div></div>
+    <div class="cell"><div class="chip"><span class="dot" style="background:var(--status-info)"></span><span class="nm">Info</span></div><div class="hx">#2C6E8F</div><div class="soft" style="background:var(--status-info-soft)"></div></div>
+  </div>
+</body></html>

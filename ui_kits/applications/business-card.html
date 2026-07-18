@@ -1,0 +1,102 @@
+<!-- @dsCard group="Applications" viewport="760x1120" name="Cartes de visite — Équipe & propositions recto" subtitle="Gilbert (PDG) · Doria (DG) + 4 recto colour options" -->
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<style>
+  body{margin:0;font-family:var(--font-body);background:var(--ink-150);padding:26px}
+  .sec{margin-bottom:30px}
+  .h{font-family:var(--font-display);font-weight:800;font-size:16px;color:var(--ink-900);margin:0 0 4px}
+  .sub{font-family:var(--font-body);font-size:13px;color:var(--ink-500);margin:0 0 16px}
+  .grid{display:flex;flex-wrap:wrap;gap:18px}
+  .wrap{display:flex;flex-direction:column;gap:7px}
+  .tag{font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;color:var(--ink-500);text-transform:uppercase}
+  .card{width:340px;height:214px;border-radius:12px;box-shadow:var(--shadow-lg);overflow:hidden;position:relative}
+</style></head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+  const { Logo, Crest, Monogram, ChickMark } = window.FAPAMDesignSystem_e12436;
+
+  const RULE = <div style={{height:4,background:"linear-gradient(90deg,var(--green-700),var(--gold-500) 60%,var(--red-600))",borderRadius:2}}/>;
+
+  const FRONTS = {
+    vert:  { label:"Vert (principal)", bg:"linear-gradient(155deg,var(--green-800),var(--green-950))", tone:"light", wm:"crest" },
+    or:    { label:"Or", bg:"var(--gold-500)", tone:"dark", wm:"chick", wmColor:"rgba(20,23,15,0.10)" },
+    ivoire:{ label:"Ivoire", bg:"var(--paper)", tone:"dark", wm:"crestline", border:"1px solid var(--border-default)" },
+    encre: { label:"Encre", bg:"radial-gradient(120% 140% at 20% 0%, #26301f, var(--ink-950))", tone:"light", wm:"chick", wmColor:"rgba(230,164,23,0.12)" },
+  };
+
+  function Front({ v }){
+    const f = FRONTS[v];
+    return (
+      <div className="card" style={{background:f.bg,display:"grid",placeItems:"center",border:f.border||"none"}}>
+        {f.wm==="crest" && <div style={{position:"absolute",right:-46,bottom:-46,opacity:.12}}><Crest size={200}/></div>}
+        {f.wm==="crestline" && <div style={{position:"absolute",right:-40,bottom:-42,opacity:.5}}><Crest size={190} variant="outline"/></div>}
+        {f.wm==="chick" && <div style={{position:"absolute",right:-24,bottom:-30,transform:"scale(1.9)",transformOrigin:"bottom right"}}><ChickMark variant="minimal" size={128} color={f.wmColor}/></div>}
+        <div style={{textAlign:"center",zIndex:1}}>
+          <Logo layout="stacked" size={38} tone={f.tone}/>
+          <div style={{marginTop:14,width:120,margin:"14px auto 0"}}>{RULE}</div>
+        </div>
+      </div>
+    );
+  }
+
+  function Back({ name, role, mono="fill" }){
+    return (
+      <div className="card" style={{background:"var(--white)",padding:22,display:"flex",flexDirection:"column",justifyContent:"space-between"}}>
+        <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start"}}>
+          <div>
+            <div style={{fontFamily:"var(--font-display)",fontWeight:800,fontSize:19,color:"var(--text-strong)",letterSpacing:"-.01em"}}>{name}</div>
+            <div style={{fontFamily:"var(--font-body)",fontSize:12.5,color:"var(--gold-700)",fontWeight:600,marginTop:3}}>{role}</div>
+          </div>
+          <Monogram size={44} variant={mono}/>
+        </div>
+        <div style={{fontFamily:"var(--font-mono)",fontSize:11,color:"var(--text-body)",lineHeight:1.9}}>
+          <div>+228 90 00 00 00 &nbsp;·&nbsp; WhatsApp</div>
+          <div>contact@fapam.tg</div>
+          <div style={{color:"var(--text-muted)"}}>Assanhoun · Djegbakondji, Togo</div>
+        </div>
+        {RULE}
+      </div>
+    );
+  }
+
+  function Labeled({ tag, children }){
+    return <div className="wrap"><span className="tag">{tag}</span>{children}</div>;
+  }
+
+  function App(){
+    return (
+      <div>
+        <div className="sec">
+          <p className="h">Cartes équipe</p>
+          <p className="sub">Recto vert (principal) + verso. Sans mention « Togo » au recto.</p>
+          <div className="grid">
+            <Labeled tag="Recto"><Front v="vert"/></Labeled>
+            <Labeled tag="Verso — PDG"><Back name="AGBANGBATIN Gilbert" role="Président-Directeur Général" mono="fill"/></Labeled>
+          </div>
+          <div className="grid" style={{marginTop:18}}>
+            <Labeled tag="Recto"><Front v="vert"/></Labeled>
+            <Labeled tag="Verso — DG"><Back name="AGBANGBATIN Doria" role="Directrice Générale" mono="gold"/></Labeled>
+          </div>
+        </div>
+
+        <div className="sec">
+          <p className="h">Recto — 4 propositions</p>
+          <p className="sub">Au-delà du vert : à choisir pour l'ensemble de la papeterie.</p>
+          <div className="grid">
+            <Labeled tag="A · Vert"><Front v="vert"/></Labeled>
+            <Labeled tag="B · Or"><Front v="or"/></Labeled>
+            <Labeled tag="C · Ivoire"><Front v="ivoire"/></Labeled>
+            <Labeled tag="D · Encre"><Front v="encre"/></Labeled>
+          </div>
+        </div>
+      </div>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById("root")).render(<App/>);
+</script>
+</body></html>

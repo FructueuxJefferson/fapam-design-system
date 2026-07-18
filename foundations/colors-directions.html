@@ -1,0 +1,52 @@
+<!-- @dsCard group="Colors" viewport="700x430" name="Palette Directions — Exploration" subtitle="Three routes compared · Direction C (green·gold·red) adopted" -->
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+  body{margin:0;font-family:var(--font-body);background:var(--paper);padding:20px;color:var(--text-body)}
+  .cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+  .col{background:var(--white);border:1px solid var(--border-subtle);border-radius:12px;overflow:hidden}
+  .col.on{border:2px solid var(--gold-500)}
+  .hd{padding:12px 14px 10px}
+  .kick{font-family:var(--font-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-faint)}
+  .nm{font-family:var(--font-display);font-weight:800;font-size:16px;color:var(--text-strong);margin:3px 0 0;letter-spacing:-.01em}
+  .sw-row{display:flex;height:44px}
+  .sw-row div{flex:1}
+  .body{padding:12px 14px 16px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}
+  .chip{font-family:var(--font-mono);font-size:10px;color:var(--text-muted);background:var(--surface-sunken);border-radius:5px;padding:3px 6px}
+  .mini{margin-top:12px;border-radius:8px;padding:12px;display:flex;align-items:center;justify-content:space-between}
+  .mini b{font-family:var(--font-display);font-weight:800;font-size:14px}
+  .btn{font-family:var(--font-display);font-weight:700;font-size:11px;padding:6px 12px;border-radius:6px}
+  .adopt{position:absolute;margin:-10px 0 0 0;font-size:9px;font-weight:800;font-family:var(--font-display);color:var(--ink-950);background:var(--gold-500);padding:2px 8px;border-radius:5px;letter-spacing:.04em}
+</style></head>
+<body>
+  <div class="cols">
+    <!-- A -->
+    <div class="col">
+      <div class="hd"><div class="kick">Direction A</div><div class="nm">Avicole classique</div></div>
+      <div class="sw-row"><div style="background:#F2B93D"></div><div style="background:#3E8E41"></div><div style="background:#1F6B2E"></div><div style="background:#FCF3DE"></div></div>
+      <div class="body">
+        <div class="chips"><span class="chip">#F2B93D</span><span class="chip">#3E8E41</span><span class="chip">#1F6B2E</span></div>
+        <div class="mini" style="background:#FCF3DE"><b style="color:#1F6B2E">Poussins</b><span class="btn" style="background:#3E8E41;color:#fff">Commander</span></div>
+      </div>
+    </div>
+    <!-- B -->
+    <div class="col">
+      <div class="hd"><div class="kick">Direction B</div><div class="nm">Confiance industrielle</div></div>
+      <div class="sw-row"><div style="background:#12324F"></div><div style="background:#2C6E8F"></div><div style="background:#C9A227"></div><div style="background:#EEF1F4"></div></div>
+      <div class="body">
+        <div class="chips"><span class="chip">#12324F</span><span class="chip">#2C6E8F</span><span class="chip">#C9A227</span></div>
+        <div class="mini" style="background:#EEF1F4"><b style="color:#12324F">Poussins</b><span class="btn" style="background:#12324F;color:#fff">Commander</span></div>
+      </div>
+    </div>
+    <!-- C adopted -->
+    <div class="col on">
+      <div class="hd"><span class="adopt">ADOPTÉE</span><div class="kick" style="margin-top:8px">Direction C</div><div class="nm">Ancrée Togo</div></div>
+      <div class="sw-row"><div style="background:var(--green-700)"></div><div style="background:var(--gold-500)"></div><div style="background:var(--red-600)"></div><div style="background:var(--paper)"></div></div>
+      <div class="body">
+        <div class="chips"><span class="chip">#1B5E3F</span><span class="chip">#E6A417</span><span class="chip">#B8362B</span></div>
+        <div class="mini" style="background:var(--green-800)"><b style="color:var(--text-on-dark)">Poussins</b><span class="btn" style="background:var(--gold-500);color:var(--ink-950)">Commander</span></div>
+      </div>
+    </div>
+  </div>
+</body></html>

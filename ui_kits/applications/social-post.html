@@ -1,0 +1,108 @@
+<!-- @dsCard group="Applications" viewport="760x820" name="Posts réseaux sociaux — 4 propositions 1080×1080" subtitle="Ivoire · Blanc · Or · Encre — accroches fortes" -->
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<style>
+  body{margin:0;font-family:var(--font-body);background:var(--ink-150);padding:26px}
+  .h{font-family:var(--font-display);font-weight:800;font-size:16px;color:var(--ink-900);margin:0 0 4px}
+  .sub{font-family:var(--font-body);font-size:13px;color:var(--ink-500);margin:0 0 18px}
+  .grid{display:flex;flex-wrap:wrap;gap:22px}
+  .wrap{display:flex;flex-direction:column;gap:8px}
+  .tag{font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;color:var(--ink-500);text-transform:uppercase}
+  .frame{width:330px;height:330px;border-radius:14px;overflow:hidden;box-shadow:var(--shadow-lg)}
+  .scale{width:1080px;height:1080px;transform:scale(0.3056);transform-origin:top left}
+</style></head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+  const { Logo, ChickMark } = window.FAPAMDesignSystem_e12436;
+
+  function Stripe(){ return <div style={{position:"absolute",top:0,left:0,right:0,height:16,background:"linear-gradient(90deg,var(--green-600),var(--gold-500) 55%,var(--red-600))"}}/>; }
+
+  // ---- Proposal 1 : IVOIRE ----
+  function Ivoire(){
+    return (
+      <div style={{width:1080,height:1080,position:"relative",background:"var(--paper)",overflow:"hidden"}}>
+        <Stripe/>
+        <div style={{position:"absolute",top:64,left:70}}><Logo size={54}/></div>
+        <div style={{position:"absolute",right:-70,bottom:-50,transform:"scale(3.7)",transformOrigin:"bottom right"}}><ChickMark variant="geometric" size={128}/></div>
+        <div style={{position:"absolute",left:70,top:300,right:120}}>
+          <span style={{display:"inline-block",background:"var(--green-800)",color:"var(--gold-300)",fontFamily:"var(--font-mono)",fontSize:20,letterSpacing:".14em",padding:"9px 18px",borderRadius:8}}>LANCEMENT · DÉCEMBRE 2026</span>
+          <h1 style={{fontFamily:"var(--font-display)",fontWeight:900,fontSize:132,lineHeight:.95,letterSpacing:"-.03em",color:"var(--green-800)",margin:"34px 0 0"}}>Le Togo<br/>se lève<br/><span style={{color:"var(--gold-500)"}}>tôt.</span></h1>
+        </div>
+        <div style={{position:"absolute",left:70,bottom:60,fontFamily:"var(--font-mono)",fontSize:23,letterSpacing:".1em",color:"var(--green-700)"}}>350 000 POUSSINS / SEMAINE</div>
+        <div style={{position:"absolute",right:70,bottom:60,fontFamily:"var(--font-mono)",fontSize:22,color:"var(--ink-400)"}}>@fapam.togo</div>
+      </div>
+    );
+  }
+
+  // ---- Proposal 2 : BLANC ----
+  function Blanc(){
+    return (
+      <div style={{width:1080,height:1080,position:"relative",background:"#fff",overflow:"hidden",display:"flex",flexDirection:"column",justifyContent:"center",padding:"0 90px"}}>
+        <div style={{position:"absolute",top:70,left:90}}><Logo size={46}/></div>
+        <div style={{fontFamily:"var(--font-mono)",fontSize:22,letterSpacing:".2em",color:"var(--red-600)",fontWeight:600,marginBottom:22}}>SOUVERAINETÉ AVICOLE · TOGO</div>
+        <h1 style={{fontFamily:"var(--font-display)",fontWeight:900,fontSize:118,lineHeight:.96,letterSpacing:"-.03em",color:"var(--ink-950)",margin:0}}>Fini<br/>l'<span style={{color:"var(--green-700)"}}>importation</span>.</h1>
+        <p style={{fontFamily:"var(--font-body)",fontSize:34,lineHeight:1.5,color:"var(--ink-600)",maxWidth:760,margin:"34px 0 0"}}>Place au poussin d'un jour, élevé chez nous.</p>
+        <div style={{display:"flex",alignItems:"center",gap:26,marginTop:60}}>
+          <ChickMark variant="rounded" size={120}/>
+          <div style={{width:2,height:96,background:"var(--border-default)"}}/>
+          <div style={{fontFamily:"var(--font-mono)",fontSize:22,color:"var(--ink-500)",lineHeight:1.7}}>@fapam.togo<br/>+228 90 00 00 00</div>
+        </div>
+        <div style={{position:"absolute",bottom:0,left:0,right:0,height:16,background:"linear-gradient(90deg,var(--green-600),var(--gold-500) 55%,var(--red-600))"}}/>
+      </div>
+    );
+  }
+
+  // ---- Proposal 3 : OR ----
+  function Or(){
+    return (
+      <div style={{width:1080,height:1080,position:"relative",background:"var(--gold-500)",overflow:"hidden"}}>
+        <div style={{position:"absolute",right:-60,bottom:-70,transform:"scale(4)",transformOrigin:"bottom right"}}><ChickMark variant="minimal" size={128} color="rgba(20,23,15,0.10)"/></div>
+        <div style={{position:"absolute",top:66,left:70}}><Logo size={50} chickVariant="geometric"/></div>
+        <div style={{position:"absolute",left:70,top:340,right:120}}>
+          <h1 style={{fontFamily:"var(--font-display)",fontWeight:900,fontSize:150,lineHeight:.9,letterSpacing:"-.03em",color:"var(--green-900)",margin:0}}>350 000</h1>
+          <div style={{fontFamily:"var(--font-display)",fontWeight:800,fontSize:56,color:"var(--green-800)",marginTop:10}}>poussins. Chaque semaine.</div>
+        </div>
+        <div style={{position:"absolute",left:70,bottom:60,fontFamily:"var(--font-mono)",fontSize:24,letterSpacing:".08em",color:"var(--green-900)"}}>Souche parentale · Traçabilité complète</div>
+      </div>
+    );
+  }
+
+  // ---- Proposal 4 : ENCRE ----
+  function Encre(){
+    return (
+      <div style={{width:1080,height:1080,position:"relative",background:"radial-gradient(130% 130% at 15% 0%, #26301f, var(--ink-950))",overflow:"hidden"}}>
+        <div style={{position:"absolute",right:-40,bottom:-40,transform:"scale(3.4)",transformOrigin:"bottom right"}}><ChickMark variant="geometric" size={128}/></div>
+        <div style={{position:"absolute",top:66,left:70}}><Logo size={50} tone="light"/></div>
+        <div style={{position:"absolute",left:70,top:330,right:130}}>
+          <div style={{fontFamily:"var(--font-mono)",fontSize:20,letterSpacing:".18em",color:"var(--gold-400)",marginBottom:26}}>NOTRE MÉRITE</div>
+          <h1 style={{fontFamily:"var(--font-display)",fontWeight:900,fontSize:104,lineHeight:.98,letterSpacing:"-.025em",color:"var(--text-on-dark)",margin:0}}>Notre souche,<br/><span style={{color:"var(--gold-400)"}}>notre souveraineté.</span></h1>
+        </div>
+        <div style={{position:"absolute",left:70,bottom:60,fontFamily:"var(--font-mono)",fontSize:22,color:"var(--text-on-dark-muted)"}}>@fapam.togo</div>
+      </div>
+    );
+  }
+
+  function Frame({children}){ return <div className="frame"><div className="scale">{children}</div></div>; }
+
+  function App(){
+    return (
+      <div>
+        <p className="h">Posts — 4 propositions (1080 × 1080)</p>
+        <p className="sub">Accroches fortes, fonds clairs (ivoire, blanc) et variantes or / encre.</p>
+        <div className="grid">
+          <div className="wrap"><span className="tag">A · Ivoire — « Le Togo se lève tôt. »</span><Frame><Ivoire/></Frame></div>
+          <div className="wrap"><span className="tag">B · Blanc — « Fini l'importation. »</span><Frame><Blanc/></Frame></div>
+          <div className="wrap"><span className="tag">C · Or — « 350 000 / semaine »</span><Frame><Or/></Frame></div>
+          <div className="wrap"><span className="tag">D · Encre — « Notre souveraineté »</span><Frame><Encre/></Frame></div>
+        </div>
+      </div>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById("root")).render(<App/>);
+</script>
+</body></html>

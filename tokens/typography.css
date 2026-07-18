@@ -1,0 +1,55 @@
+/* ============================================================
+   FAPAM — TYPOGRAPHY TOKENS
+   Display: Archivo · Body: IBM Plex Sans · Mono: IBM Plex Mono
+   ============================================================ */
+
+:root {
+  /* Families */
+  --font-display: "Archivo", "Arial Narrow", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
+
+  /* Weights */
+  --fw-regular: 400; /* @kind font */
+  --fw-medium: 500; /* @kind font */
+  --fw-semibold: 600; /* @kind font */
+  --fw-bold: 700; /* @kind font */
+  --fw-extrabold: 800; /* @kind font */
+  --fw-black: 900; /* @kind font */
+
+  /* Type scale (rem, 16px base) */
+  --fs-display-2xl: 5rem;    /* 80 — hero wordmark moments */
+  --fs-display-xl: 3.75rem;  /* 60 */
+  --fs-display-lg: 3rem;     /* 48 */
+  --fs-h1: 2.25rem;          /* 36 */
+  --fs-h2: 1.75rem;          /* 28 */
+  --fs-h3: 1.375rem;         /* 22 */
+  --fs-h4: 1.125rem;         /* 18 */
+  --fs-body-lg: 1.125rem;    /* 18 */
+  --fs-body: 1rem;           /* 16 */
+  --fs-body-sm: 0.875rem;    /* 14 */
+  --fs-caption: 0.75rem;     /* 12 */
+  --fs-overline: 0.6875rem;  /* 11 */
+
+  /* Line heights */
+  --lh-tight: 1.04; /* @kind font */
+  --lh-snug: 1.18; /* @kind font */
+  --lh-heading: 1.28; /* @kind font */
+  --lh-body: 1.6; /* @kind font */
+  --lh-relaxed: 1.75; /* @kind font */
+
+  /* Letter spacing */
+  --ls-tighter: -0.03em; /* @kind font */
+  --ls-tight: -0.015em; /* @kind font */
+  --ls-normal: 0em; /* @kind font */
+  --ls-wide: 0.04em; /* @kind font */
+  --ls-overline: 0.16em; /* @kind font */ /* uppercase labels / kickers */
+
+  /* Semantic roles */
+  --text-display-font: var(--font-display);
+  --text-display-weight: var(--fw-extrabold);
+  --text-heading-font: var(--font-display);
+  --text-heading-weight: var(--fw-bold);
+  --text-body-font: var(--font-body);
+  --text-overline-transform: uppercase;
+}

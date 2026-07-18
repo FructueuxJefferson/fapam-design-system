@@ -1,0 +1,35 @@
+<!-- @dsCard group="Brand" viewport="700x260" name="Logo Do & Don't" subtitle="Protect the mark — clear space, tone, integrity" -->
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../_ds_bundle.js"></script>
+<style>
+  body{margin:0;font-family:var(--font-body);background:var(--paper);padding:18px}
+  .grid{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:12px}
+  .cell{background:var(--white);border:1px solid var(--border-subtle);border-radius:10px;overflow:hidden}
+  .art{height:76px;display:flex;align-items:center;justify-content:center;padding:8px}
+  .lab{display:flex;align-items:center;gap:6px;padding:8px 10px;border-top:1px solid var(--border-subtle);font-size:11px;font-weight:600}
+  .do{color:var(--status-success)} .dont{color:var(--status-danger)}
+  .ic{width:15px;height:15px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:10px;font-weight:800}
+</style></head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+  const { Logo } = window.FAPAMDesignSystem_e12436;
+  const Ok = () => <span className="ic" style={{background:"var(--status-success)"}}>✓</span>;
+  const No = () => <span className="ic" style={{background:"var(--status-danger)"}}>✕</span>;
+  function App(){
+    return (
+      <div className="grid">
+        <div className="cell"><div className="art" style={{background:"#fff"}}><Logo size={26}/></div><div className="lab do"><Ok/> Clear space + fond neutre</div></div>
+        <div className="cell"><div className="art" style={{background:"var(--green-900)"}}><Logo size={26} tone="light"/></div><div className="lab do"><Ok/> Négatif sur vert foncé</div></div>
+        <div className="cell"><div className="art" style={{background:"#fff"}}><div style={{transform:"scaleX(1.5)"}}><Logo size={24} showDescriptor={false}/></div></div><div className="lab dont"><No/> Ne pas déformer</div></div>
+        <div className="cell"><div className="art" style={{background:"var(--gold-400)"}}><Logo size={24} showDescriptor={false}/></div><div className="lab dont"><No/> Pas sur fond saturé</div></div>
+      </div>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById("root")).render(<App/>);
+</script>
+</body></html>

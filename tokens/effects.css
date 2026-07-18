@@ -1,0 +1,30 @@
+/* ============================================================
+   FAPAM — EFFECTS: shadows, focus, motion
+   Shadows are soft and low; the brand reads solid, not glossy.
+   ============================================================ */
+
+:root {
+  /* Elevation — warm-tinted, low-spread */
+  --shadow-xs: 0 1px 2px rgba(18, 20, 14, 0.06);
+  --shadow-sm: 0 1px 3px rgba(18, 20, 14, 0.08), 0 1px 2px rgba(18, 20, 14, 0.05);
+  --shadow-md: 0 4px 10px rgba(18, 20, 14, 0.08), 0 2px 4px rgba(18, 20, 14, 0.05);
+  --shadow-lg: 0 12px 28px rgba(18, 20, 14, 0.10), 0 4px 10px rgba(18, 20, 14, 0.06);
+  --shadow-xl: 0 24px 60px rgba(18, 20, 14, 0.14);
+
+  /* Accent glow (rare — CTAs on dark) */
+  --shadow-accent: 0 8px 24px rgba(230, 164, 23, 0.28);
+
+  /* Focus ring */
+  --focus-ring: 0 0 0 3px rgba(35, 122, 79, 0.35);
+  --focus-ring-accent: 0 0 0 3px rgba(230, 164, 23, 0.40);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.2, 0.6, 0.2, 1); /* @kind other */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); /* @kind other */
+  --dur-fast: 120ms; /* @kind other */
+  --dur-base: 200ms; /* @kind other */
+  --dur-slow: 320ms; /* @kind other */
+
+  /* Hairline separators over dark */
+  --divider-on-dark: linear-gradient(90deg, transparent, rgba(255,255,255,0.14), transparent); /* @kind other */
+}

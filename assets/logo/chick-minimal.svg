@@ -1,0 +1,9 @@
+<svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FAPAM chick — minimal silhouette">
+  
+  <path fill="currentColor" fill-rule="evenodd" d="&#xA;    M62 18&#xA;    C80 18 93 31 93 48&#xA;    C93 53 91 58 88 62&#xA;    C97 67 102 77 102 88&#xA;    C102 103 88 112 61 112&#xA;    C36 112 23 102 23 84&#xA;    C23 63 36 47 50 40&#xA;    C48 36 47 31 47 27&#xA;    C47 21 54 18 62 18 Z&#xA;    M88 44 L108 51 L88 58 Z&#xA;    M78 45 m -4.4 0 a 4.4 4.4 0 1 0 8.8 0 a 4.4 4.4 0 1 0 -8.8 0 Z&#xA;  "></path>
+  
+  <g stroke="currentColor" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M54 105 L54 122 L63 122"></path>
+    <path d="M70 105 L70 122 L79 122"></path>
+  </g>
+</svg>
